@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: animalclef
+Version: 0.1.0
+Summary: AnimalCLEF 2026 semestral work: features, LightGlue matching, clustering, submissions
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scipy
+Requires-Dist: scikit-learn>=1.3
+Provides-Extra: gpu
+Requires-Dist: torch; extra == "gpu"
+Requires-Dist: timm; extra == "gpu"
+Requires-Dist: transformers==4.49.0; extra == "gpu"
+Requires-Dist: wildlife-datasets; extra == "gpu"
+Requires-Dist: opencv-python-headless; extra == "gpu"
+Requires-Dist: optuna; extra == "gpu"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: optuna; extra == "dev"

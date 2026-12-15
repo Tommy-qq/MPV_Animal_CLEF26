@@ -1,0 +1,11 @@
+name,description,public_score
+baseline,starter notebook (DBSCAN eps by hand),0.19401
+submission1,Exp 1 Optuna eps,0.20706
+submission2,Exp 2 clustering + orientation + fusion (submission3 was identical),0.30297
+submission4,Exp 6 salamander gallery with global embeddings,0.28
+submission5,Exp 7 lizard complete linkage thr 0.36 on submission3,0.30419
+submission6_0.525,Exp 9 lynx LightGlue fusion thr 0.525,0.34353
+submission6_0.55,Exp 9 lynx LightGlue fusion thr 0.55 (= current lynx),0.35161
+submission8,Exp 10 salamander LightGlue fusion thr 0.225 on submission6_0.55,0.37119
+submission9,Exp 13 salamander gallery T=40 M=20,0.3699
+submission10,Exp 13 salamander gallery T=60 M=40,0.37122

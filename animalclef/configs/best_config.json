@@ -1,0 +1,64 @@
+{
+  "_about": "Best known configuration per species. Public leaderboard 0.37119 (submission8). Edit this file, never a notebook cell.",
+  "_score": {
+    "public": 0.55575,
+    "note": "hires_k190. final_hires_t073 (this config) predicted ~0.5593, pending. Public covers ~48% of test; differences < 0.01 are noise"
+  },
+  "_provenance": "lizard Exp 19 (hires matching, 2048 keypoints / side 1600, cap 240, 190 clusters) + turtle Exp 18 (complete 0.73) + lynx Exp 9/18 (0.55) + salamander Exp 10 (0.225)",
+  "LynxID2025": {
+    "model": "miewid",
+    "orient": false,
+    "lightglue": {
+      "alpha": 0.8,
+      "cap": 120
+    },
+    "cluster": {
+      "method": "average",
+      "thr": 0.55
+    },
+    "_note": "Exp 18: thr 0.55 is an interior optimum - 0.525 scored lower and 0.575 scored 0.53713 (-0.0063) while growing the largest cluster from 186 to 260 images. Candidates were chosen without the orientation constraint (Exp 15), which Exp 15 showed does not matter."
+  },
+  "SalamanderID2025": {
+    "model": "miewid",
+    "orient": false,
+    "lightglue": {
+      "alpha": 0.3,
+      "cap": 120
+    },
+    "cluster": {
+      "method": "average",
+      "thr": 0.225
+    },
+    "gallery": null,
+    "_alternative": {
+      "gallery": {
+        "T": 60,
+        "M": 40
+      },
+      "public": 0.37122,
+      "note": "equivalent on the public score; supported by validation (Experiment 12)"
+    }
+  },
+  "SeaTurtleID2022": {
+    "model": "fusion",
+    "orient": false,
+    "cluster": {
+      "method": "complete",
+      "thr": 0.73
+    },
+    "_note": "Exp 18: 0.73 scored 0.54691 against 0.54341 at 0.764 (+0.014 turtle ARI, below the noise floor but in the direction predicted by the cluster-diameter argument). 0.81 (103 clusters, matching the 100 true identities) cost 0.072 turtle ARI, so matching the true cluster count is NOT the objective. Validation plateau is 0.710-0.765."
+  },
+  "TexasHornedLizards": {
+    "model": "lightglue",
+    "orient": false,
+    "lightglue": {
+      "cap": 240,
+      "cache_tag": "test_hires"
+    },
+    "cluster": {
+      "method": "average",
+      "k": 190
+    },
+    "_note": "Exp 19: ALIKED+LightGlue on the central crop at 2048 keypoints and longest side 1600 (cache tag test_hires), average linkage on D = 1 - min(inliers/240,1) cut to 190 clusters, public 0.55575 against 0.55360 for the same cut on the original 1024/1024 export - inside the noise floor, so the denser matching is not proven better. cap scales with the keypoint budget: at cap 120 the hires distances saturate and the cut resolves arbitrary ties. WARNING: the public curve spikes at k=190 (k195 0.52531, k200 0.52741, k205 0.53173), so 190 is not a plateau."
+  }
+}
